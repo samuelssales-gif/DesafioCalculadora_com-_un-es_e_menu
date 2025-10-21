@@ -1,0 +1,14 @@
+C:\Users\09821784330\OneDrive\BackEnd_Torloni\DesafioCalculadora01\bin\Debug\net9.0\DesafioCalculadora01.exe
+C:\Users\09821784330\OneDrive\BackEnd_Torloni\DesafioCalculadora01\bin\Debug\net9.0\DesafioCalculadora01.deps.json
+C:\Users\09821784330\OneDrive\BackEnd_Torloni\DesafioCalculadora01\bin\Debug\net9.0\DesafioCalculadora01.runtimeconfig.json
+C:\Users\09821784330\OneDrive\BackEnd_Torloni\DesafioCalculadora01\bin\Debug\net9.0\DesafioCalculadora01.dll
+C:\Users\09821784330\OneDrive\BackEnd_Torloni\DesafioCalculadora01\bin\Debug\net9.0\DesafioCalculadora01.pdb
+C:\Users\09821784330\OneDrive\BackEnd_Torloni\DesafioCalculadora01\obj\Debug\net9.0\DesafioCalculadora01.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\09821784330\OneDrive\BackEnd_Torloni\DesafioCalculadora01\obj\Debug\net9.0\DesafioCalculadora01.AssemblyInfoInputs.cache
+C:\Users\09821784330\OneDrive\BackEnd_Torloni\DesafioCalculadora01\obj\Debug\net9.0\DesafioCalculadora01.AssemblyInfo.cs
+C:\Users\09821784330\OneDrive\BackEnd_Torloni\DesafioCalculadora01\obj\Debug\net9.0\DesafioCalculadora01.csproj.CoreCompileInputs.cache
+C:\Users\09821784330\OneDrive\BackEnd_Torloni\DesafioCalculadora01\obj\Debug\net9.0\DesafioCalculadora01.dll
+C:\Users\09821784330\OneDrive\BackEnd_Torloni\DesafioCalculadora01\obj\Debug\net9.0\refint\DesafioCalculadora01.dll
+C:\Users\09821784330\OneDrive\BackEnd_Torloni\DesafioCalculadora01\obj\Debug\net9.0\DesafioCalculadora01.pdb
+C:\Users\09821784330\OneDrive\BackEnd_Torloni\DesafioCalculadora01\obj\Debug\net9.0\DesafioCalculadora01.genruntimeconfig.cache
+C:\Users\09821784330\OneDrive\BackEnd_Torloni\DesafioCalculadora01\obj\Debug\net9.0\ref\DesafioCalculadora01.dll
